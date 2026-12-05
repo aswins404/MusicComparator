@@ -2,7 +2,7 @@
 
 **Compare your local music playlist with your Spotify library. Find matching songs, missing tracks, duplicates, and different versions — all in one place.**
 
-🌐 **Live Website:** [https://aswins404.github.io/MusicComparator](https://aswins404.github.io/MusicComparator)
+🌐 **Live Website:** [https://aswins404.github.io/PlaylistComparator](https://aswins404.github.io/PlaylistComparator)
 
 ---
 
