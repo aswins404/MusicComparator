@@ -204,21 +204,6 @@ http://localhost:8000
 
 ---
 
-## 🌐 GitHub Pages Deployment
-
-Soundcheck is a static website and can be hosted using GitHub Pages.
-
-1. Upload all project files to your GitHub repository.
-2. Open repository **Settings**.
-3. Navigate to **Pages**.
-4. Select **Deploy from a branch**.
-5. Choose the `main` branch and `/ (root)` folder.
-6. Save your settings.
-
-Your website will be available through your GitHub Pages URL.
-
----
-
 ## 📄 License
 
 This project is licensed under the **MIT License**.
@@ -226,11 +211,3 @@ This project is licensed under the **MIT License**.
 The full license terms are available in the `LICENSE` file included in this repository.
 
 You are free to use, modify, and distribute this software under the terms of the MIT License.
-
----
-
-## 🎶 Enjoy Your Music Library!
-
-Soundcheck makes comparing music libraries easier, helping you identify missing songs, organize matching tracks, and keep your playlists in sync.
-
-🌐 **Live Website:** [Open Soundcheck](https://aswins404.github.io/MusicComparator)
